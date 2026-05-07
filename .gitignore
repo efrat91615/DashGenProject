@@ -1,0 +1,18 @@
+# Environment files with secrets
+.env
+WebApi/WebApiShop/WebApiShop/.env
+
+# App settings with secrets
+WebApi/WebApiShop/WebApiShop/appsettings.json
+WebApi/WebApiShop/WebApiShop/appsettings.Development.json
+
+# Files with exposed API keys
+PROJECT_STATUS.md
+HOW_TO_REPLACE_API_KEY.txt
+
+# Video files
+*.mp4
+
+# VS folders
+.vs/
+WebApi/.vs/
